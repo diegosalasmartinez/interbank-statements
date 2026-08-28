@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interbank-statements"
+version = "0.1.0"
+description = "Parse transactions out of Interbank (Peru) credit card statement PDFs"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Diego Salas" }]
+requires-python = ">=3.8"
+dependencies = ["pdfplumber>=0.10"]
+keywords = ["interbank", "peru", "estado de cuenta", "eecc", "credit card", "pdf"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+interbank-statements = "interbank_statements.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+# Bank statements and exports stay local, never in the repo
+*.pdf
+*.csv
+.env
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
